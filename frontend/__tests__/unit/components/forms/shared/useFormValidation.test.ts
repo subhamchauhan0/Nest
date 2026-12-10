@@ -74,7 +74,7 @@ describe('useFormValidation', () => {
     expect(validator).toHaveBeenCalledTimes(1)
 
     // Rerender with same dependency value; validator should not re-run even with new rules array.
-    rerender({ dep: '', shouldValidate: false })
+    rerender({ dep: '', shouldValidate: true })
     expect(result.current).toBe(initialErrors)
     expect(validator).toHaveBeenCalledTimes(1)
 
